@@ -66,6 +66,14 @@
         { id: 'wr-e', text: 'Redesign your robot', event: 'robot:redesigned' },
         { id: 'wr-f', text: 'Become a Robot Creator and File Explorer', event: 'robot:complete' }
     ] },
+    { id: 'w4', label: 'Week 4', title: 'Search and Discover', app: 'wondersearch', appLabel: 'Open WonderSearch', steps: [
+      { id: 'w4-search', text: 'Type a question and search', event: 'wondersearch:searched' },
+      { id: 'w4-results', text: 'Look at the results', event: 'wondersearch:results_viewed', test: function (d) { return !!d && d.count > 0; } },
+      { id: 'w4-open', text: 'Open a result to read it', event: 'wondersearch:result_selected' },
+      { id: 'w4-focus', text: 'Find the answer on the page', event: 'wondersearch:focused' },
+      { id: 'w4-save', text: 'Save a discovery', event: 'wondersearch:discovery_saved' },
+      { id: 'w4-mission', text: 'Finish a WonderSearch mission', event: 'wondersearch:mission_completed' }
+    ] },
     { id: 'w5', label: 'Week 5', title: 'The Missing Power Crystal', app: 'crystalmystery', appLabel: 'Open the Adventure', steps: [
       { id: 'w5-a', text: 'Cross out the river path and find the cave', event: 'crystalmystery:paths' },
       { id: 'w5-b', text: 'Spot the footprint pattern', event: 'crystalmystery:pattern' },
@@ -73,7 +81,7 @@
       { id: 'w5-d', text: 'Restore the power to the village', event: 'crystalmystery:power' }
     ] }
   ];
-  var COMING = [{ label: 'Week 4', title: 'Coming soon' }, { label: 'Week 5', title: 'Coming soon' }];
+  var COMING = [{ label: 'Week 6', title: 'Coming soon' }, { label: 'Week 7', title: 'Coming soon' }];
 
   var progress = {};
   function stepsAll() { var a = []; MISSIONS.forEach(function (m) { m.steps.forEach(function (s) { a.push(s); }); }); return a; }
